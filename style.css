@@ -1,0 +1,84 @@
+/* Mise en page générale de l'application */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 40px;
+}
+
+.container {
+    max-width: 800px;
+    margin: auto;
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 4px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* Style du tableau HTML */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 15px;
+}
+
+th {
+    background-color: #0073aa;
+    color: white;
+    padding: 10px;
+    text-align: center;
+}
+
+td {
+    padding: 8px 12px;
+    border-bottom: 1px solid #dddddd;
+    text-align: center;
+}
+
+/* Alternance de couleur des lignes */
+tbody tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+/* Style de la ligne des totaux */
+.summary-row td {
+    font-weight: bold;
+    background-color: #eeeeee;
+    text-align: left;
+}
+
+/* Alignement des boutons à droite */
+.actions {
+    text-align: right;
+    margin-top: 10px;
+}
+
+/* Apparence générale des boutons */
+.btn {
+    display: inline-block;
+    padding: 8px 14px;
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+    border-radius: 3px;
+    margin-left: 5px;
+}
+
+/* Couleurs spécifiques demandées dans la maquette */
+.btn-console { background-color: #b58900; }
+.btn-supprimer { background-color: #dc322f; }
+.btn-modifier { background-color: #111111; }
+.btn-ajouter { background-color: #2aa198; }
+
+.btn:hover {
+    opacity: 0.85;
+}
+
+/* Boîte d'affichage du code JSON */
+.json-box {
+    background: #272822;
+    color: #f8f8f2;
+    padding: 15px;
+    border-radius: 4px;
+    overflow-x: auto;
+}
